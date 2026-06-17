@@ -1,0 +1,30 @@
+'''
+steps: agentic ai -> vehicle comprator
+1. UI (stream lit in python)
+   1.a setup python
+   1.b setup virtual env in system 
+   
+   1.c write code to develop UI
+   1.d run and test it 
+
+2. persist messages in session
+   2.a chat interface UI -> messages must be persistent in session (temporarily)
+   2.b add set of dummy questions and mock user AI chat 
+   2.c run and test it 
+
+3. explore agentic AI framework (crew ai)
+   3.a setup crew ai
+   3.b use opem ai and serper to configure crew ai
+   3.c run and test it
+
+4. integrate streamlit UI with crew AI agent 
+   4.a setup the project where vehicle comparison can be done 
+   4.b deploy the application on real time server in one time 
+'''
+
+
+
+streamlit
+crewai
+openai
+python-dotenv
